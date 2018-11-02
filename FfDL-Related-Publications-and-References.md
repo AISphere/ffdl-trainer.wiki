@@ -27,7 +27,7 @@
 - [Scalable Multi-Framework Multi-Tenant Lifecycle Management of Deep Learning Training Jobs](http://learningsys.org/nips17/assets/papers/paper_29.pdf)
 - [Dependability in a Multi-tenant Multi-framework Deep Learning as-a-Service Platform](https://arxiv.org/abs/1805.06801)
 
-# FfDL Ecosystem and Related Projects
+## FfDL Ecosystem and Related Projects
 - [Adversarial Robustness Toolbox](https://developer.ibm.com/code/open/projects/adversarial-robustness-toolbox/), [Github](https://github.com/IBM/adversarial-robustness-toolbox), [paper](https://arxiv.org/pdf/1807.01069)
 - [AI Fairness 360 (AIF360)](https://github.com/IBM/AIF360), [docs](https://aif360.readthedocs.io/en/latest/), [paper](https://arxiv.org/abs/1810.01943), [video](https://www.youtube.com/watch?v=X1NsrcaRQTE)
 - [IBM Cloud Object Storage Plugin](https://github.com/IBM/ibmcloud-object-storage-plugin)
@@ -36,11 +36,12 @@
   - [H2O-3 on FfDL: Bringing deep learning and machine learning closer together](https://developer.ibm.com/code/2018/06/25/h2o-on-ffdl-bringing-deep-learning-and-machine-learning-closer-together/)
 - [Seldon Integration](https://github.com/IBM/FfDL/tree/master/community/FfDL-Seldon)
 
-# IBM Products
-## Watson Machine Learning and Watson Studio
+## IBM Products
+### Watson Machine Learning and Watson Studio
 - [IBM Watson Machine Learning](https://www.ibm.com/cloud/machine-learning)
 - [IBM Watson Studio](https://www.ibm.com/cloud/watson-studio)
 - [IBM Watson Studio Workshop](https://github.com/PubChimps/DLaaSWorkshop)
 - [IBM Watson Studio: Deep Learning as a Service](https://www.ibm.com/cloud/deep-learning)
+### IBM Cloud
 - [IBM Cloud Container Service](https://www.ibm.com/cloud/container-service)
 - [IBM Cloud Object Storage](https://www.ibm.com/cloud/object-storage)
