@@ -28,7 +28,8 @@
 - [Dependability in a Multi-tenant Multi-framework Deep Learning as-a-Service Platform](https://arxiv.org/abs/1805.06801)
 
 # FfDL Ecosystem and Related Projects
-- [Adversarial Robustness Toolbox](https://developer.ibm.com/code/open/projects/adversarial-robustness-toolbox/), [Github](https://github.com/IBM/adversarial-robustness-toolbox)
+- [Adversarial Robustness Toolbox](https://developer.ibm.com/code/open/projects/adversarial-robustness-toolbox/), [Github](https://github.com/IBM/adversarial-robustness-toolbox), [paper](https://arxiv.org/pdf/1807.01069)
+- [AI Fairness 360 (AIF360)](https://github.com/IBM/AIF360), [docs](https://aif360.readthedocs.io/en/latest/), [paper](https://arxiv.org/abs/1810.01943), [video](https://www.youtube.com/watch?v=X1NsrcaRQTE)
 - [IBM Cloud Object Storage Plugin](https://github.com/IBM/ibmcloud-object-storage-plugin)
 - [IBM Code Model Asset Exchange (MAX)](https://developer.ibm.com/code/exchanges/models/)
 - [H2O.ai Integration](https://github.com/IBM/FfDL/tree/master/community/FfDL-H2Oai)
