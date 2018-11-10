@@ -9,6 +9,7 @@
 - [Deep Learning Advances from IBM Research](https://www.ibm.com/blogs/research/2018/03/deep-learning-advances/)
 - [Scalable distributed training using Horovod in FfDL](https://developer.ibm.com/code/2018/07/18/scalable-distributed-training-using-horovod-in-ffdl/)
 - [Announcing PyTorch 1.0 and ONNX support in Fabric for Deep Learning](https://developer.ibm.com/blogs/2018/10/01/announcing-pytorch-1-support-in-fabric-for-deep-learning/)
+- [Talk by Animesh Singh at LF Deep Learning about AI Pipelines including ART, AIF360 and MAX](https://bit.ly/2RMZbKq), [link2](https://zoom.us/recording/play/ApLrKaZxgYzIM0WaK_IrIpSy6sHc7Aqfa7SSPw6Bb1wp6SEbaN2byKQMPNfiuZ05?continueMode=true)
 ### Independent
 - [Q&A on IBM's Fabric for Deep Learning with Chief Architect of Watson (InfoQ)](https://www.infoq.com/news/2018/04/ffdl-ruchir-puri)
 - [IBM wants to open up the deep learning expertise bottleneck (IT World)](https://www.itworld.com/article/3263454/cloud-computing/ibm-wants-to-open-up-the-deep-learning-expertise-bottleneck.html)
